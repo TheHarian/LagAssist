@@ -22,8 +22,8 @@ public class EconomyManager {
 		if (setupEconomy() && !reload) {
 			runPayTask();
 		}
-		
-		Bukkit.getLogger().info("    §e[§a✔§e] §fEconomy manager");
+
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fEconomy manager");
 
 	}
 

@@ -27,7 +27,7 @@ public class ChkAnalyse {
 	private static List<ChkStats> scores = new ArrayList<ChkStats>();
 
 	public static void Enabler() {
-		Bukkit.getLogger().info("    §e[§a✔§e] §fChunk Analyser.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fChunk Analyser.");
 
 		Set<String> slist = Main.config.getConfigurationSection("chunkanalyse.values").getKeys(false);
 

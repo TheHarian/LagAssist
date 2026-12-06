@@ -52,7 +52,7 @@ public class StackManager implements Listener {
 		}
 
 		StackChunk.runStart();
-		Bukkit.getLogger().info("    §e[§a✔§e] §fSmart Mob Stacker.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fSmart Mob Stacker.");
 	}
 
 	public static boolean isStacked(Entity ent) {

@@ -28,7 +28,7 @@ import org.bukkit.event.player.PlayerInteractEvent;
 public class MicroManager implements Listener {
 
 	public static void Enabler(boolean reload) {
-		Bukkit.getLogger().info("    §e[§a✔§e] §fMicroFeatures.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fMicroFeatures.");
 
 		if (!reload) {
 			runTask();

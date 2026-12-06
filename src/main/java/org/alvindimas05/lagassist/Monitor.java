@@ -28,7 +28,7 @@ public class Monitor {
 	private static BukkitTask btk;
 
 	public static void Enabler(boolean reload) {
-		Bukkit.getLogger().info("    §e[§a✔§e] §fLag Monitor.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fLag Monitor.");
 
 		for (byte[] row : colors)
 			Arrays.fill(row, (byte) 34);
@@ -102,7 +102,7 @@ public class Monitor {
 		}
 
 		// if (tps < 19.5) {
-		// Bukkit.getLogger().info(Main.PREFIX + "TPS under 19.5!
+		// Bukkit.getConsoleSender().sendMessage(Main.PREFIX + "TPS under 19.5!
 		// Culling redstone.");
 		// Redstone.CullRedstone();
 		// SmartMob.Spawning = true;
@@ -110,7 +110,7 @@ public class Monitor {
 		// Physics.denyphysics = false;
 		// }
 		// } else if (tps < 18.5) {
-		// Bukkit.getLogger().info(Main.PREFIX + "TPS under 18.5!
+		// Bukkit.getConsoleSender().sendMessage(Main.PREFIX + "TPS under 18.5!
 		// Culling redstone & disabling Physics");
 		// SmartMob.Spawning = true;
 		// if (!Main.config.getBoolean("deny-physics.enabled")) {
@@ -118,7 +118,7 @@ public class Monitor {
 		// }
 		// Redstone.CullRedstone();
 		// } else if (tps < 15) {
-		// Bukkit.getLogger().info(Main.PREFIX + "TPS under 15.0!
+		// Bukkit.getConsoleSender().sendMessage(Main.PREFIX + "TPS under 15.0!
 		// Aggresive systems has been activated");
 		// if (!Main.config.getBoolean("deny-physics.enabled")) {
 		// Physics.denyphysics = true;
@@ -142,7 +142,7 @@ public class Monitor {
 					@Override
 					public void run() {
 						if (Main.config.getBoolean("lag-measures.announce.enabled")) {
-							Bukkit.getLogger().info("    §e[§a☯§e] §fRunning lag check task.");
+							Bukkit.getConsoleSender().sendMessage("    §e[§a☯§e] §fRunning lag check task.");
 						}
 
 						LagMeasures(Double.valueOf(getTPS(0)));
@@ -201,7 +201,7 @@ public class Monitor {
 				double min = medtps - 5;
 
 				double ntps = 89 - (ctps - min) * 8;
-				// Bukkit.getLogger().info(String.valueOf(ntps));
+				// Bukkit.getConsoleSender().sendMessage(String.valueOf(ntps));
 				for (int i = 89; i > 9; i--) {
 					if (i == (int) ntps) {
 						colors[124][i] = 18;

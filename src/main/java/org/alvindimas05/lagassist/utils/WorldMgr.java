@@ -15,7 +15,7 @@ public class WorldMgr {
 
 	public static void Enabler() {
 		if (Main.config.getBoolean("blacklisted-worlds.enabled")) {
-			Bukkit.getLogger().info("    §e[§a✔§e] §fWorldManager.");
+			Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fWorldManager.");
 			blacklist = Main.config.getStringList("blacklisted-worlds.list");
 
 		}

@@ -75,13 +75,13 @@ public class ClientMain implements Listener {
 		PluginCommand cmd = Reflection.getCommand(command, Main.p);
 
 		if (Reflection.getCommandMap().getCommand(ClientMain.command) != null) {
-			Bukkit.getLogger().info("    §e[§a✖§e] §fClient Optimizer - The command is already registered");
+			Bukkit.getConsoleSender().sendMessage("    §e[§a✖§e] §fClient Optimizer - The command is already registered");
 			return;
 		}
 		Reflection.getCommandMap().register(Main.p.getDescription().getName(), cmd);
 		Main.p.getCommand(ClientMain.command).setExecutor(new ClientCmdListener());
 
-		Bukkit.getLogger().info("    §e[§a✔§e] §fClient Optimizer. " + (VersionMgr.isV_17Plus() ? " EXPERIMENTAL SUPPORT 1.17+" : ""));
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fClient Optimizer. " + (VersionMgr.isV_17Plus() ? " EXPERIMENTAL SUPPORT 1.17+" : ""));
 		
 
 	}

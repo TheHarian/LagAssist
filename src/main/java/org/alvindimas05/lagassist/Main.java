@@ -25,7 +25,6 @@ import org.alvindimas05.lagassist.client.ClientMain;
 import org.alvindimas05.lagassist.economy.EconomyManager;
 import org.alvindimas05.lagassist.hoppers.HopperManager;
 import org.alvindimas05.lagassist.logpurger.PurgerMain;
-import org.alvindimas05.lagassist.metrics.MetricsManager;
 import org.alvindimas05.lagassist.microfeatures.MicroManager;
 import org.alvindimas05.lagassist.packets.PacketInjector;
 import org.alvindimas05.lagassist.packets.PacketMain;
@@ -62,7 +61,7 @@ public class Main extends JavaPlugin implements Listener {
 		// Start Smart updater to check for updates.
 		SmartUpdater.Enabler();
 
-		Bukkit.getLogger().info(Main.PREFIX + "Enabling Systems:");
+		Bukkit.getConsoleSender().sendMessage(Main.PREFIX + "Enabling Systems:");
 		EnableClasses(false);
 
 		getServer().getPluginManager().registerEvents(this, this);
@@ -95,8 +94,6 @@ public class Main extends JavaPlugin implements Listener {
 		ClientMain.Enabler();
 		DataGUI.Enabler(reload);
 
-		MetricsManager.Enabler(reload);
-
 		PacketMain.Enabler(reload);
 
 		// API ICON
@@ -106,7 +103,7 @@ public class Main extends JavaPlugin implements Listener {
 	public static void ReloadPlugin(CommandSender s) {
 		config = Others.getConfig(file, 32);
 
-		Bukkit.getLogger().info(Main.PREFIX + "Reloading Systems:");
+		Bukkit.getConsoleSender().sendMessage(Main.PREFIX + "Reloading Systems:");
 		EnableClasses(true);
 
 		s.sendMessage(Main.PREFIX + "Reloaded the config successfully.");

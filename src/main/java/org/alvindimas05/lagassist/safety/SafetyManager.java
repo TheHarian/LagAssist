@@ -36,7 +36,7 @@ public class SafetyManager {
 		}
 		
 		
-		Bukkit.getLogger().info("    §e[§a✔§e] §fSafety Manager.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fSafety Manager.");
 	}
 
 	public static void startTask() {

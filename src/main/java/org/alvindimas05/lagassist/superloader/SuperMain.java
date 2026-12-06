@@ -10,7 +10,7 @@ public class SuperMain {
 			return;
 		}
 		
-		Bukkit.getLogger().info("    §e[§a✔§e] §fSuperLoader.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fSuperLoader.");
 		
 		
 	}

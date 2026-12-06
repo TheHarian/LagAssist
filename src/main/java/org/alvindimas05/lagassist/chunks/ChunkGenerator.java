@@ -152,8 +152,7 @@ public class ChunkGenerator {
 					pregenChunk(chunks.get(i));
 					if (i % 300 == 0 && i != 0) {
 						int percent = (int) ((double) i / chunks.size() * 100);
-						Bukkit.getLogger()
-								.info("§e[§a✪§e] §fThe pregeneration of the §2"
+						Bukkit.getConsoleSender().sendMessage("§e[§a✪§e] §fThe pregeneration of the §2"
 										+ Chat.capitalize(world.getName()) + " §fworld is at §a" + percent
 										+ "% completion.");
 					}
@@ -167,8 +166,7 @@ public class ChunkGenerator {
 				}
 				gentask.cancel();
 				gentask = null;
-				Bukkit.getLogger()
-						.info("§e[§a✪§e] §fThe pregeneration of the §2" + Chat.capitalize(world.getName())
+				Bukkit.getConsoleSender().sendMessage("§e[§a✪§e] §fThe pregeneration of the §2" + Chat.capitalize(world.getName())
 								+ " §fworld is finished. Thank you for your patience.");
 
 			}

@@ -38,7 +38,7 @@ public class MonTools implements Listener {
             Main.p.getServer().getPluginManager().registerEvents(new MonTools(), Main.p);
         }
 
-        Bukkit.getLogger().info("    §e[§a✔§e] §fMapVisualizer.");
+        Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fMapVisualizer.");
 
         if (VersionMgr.isNewMaterials()) {
             mapitem =  createMapItem();
@@ -55,7 +55,7 @@ public class MonTools implements Listener {
                     view.addRenderer(new TpsRender());
                 }
             } else {
-                Bukkit.getLogger().warning(Main.PREFIX + "Can't find Map ID on Map Monitor");
+                Bukkit.getConsoleSender().sendMessage(Main.PREFIX + "Can't find Map ID on Map Monitor");
             }
         } else {
             MapView map = Bukkit.createMap(Bukkit.getWorlds().get(0));

@@ -37,7 +37,7 @@ public class HopperManager implements Listener {
 			ChunkHoppers.Enabler(reload);
 		}
 
-		Bukkit.getLogger().info("    §e[§a✔§e] §fHopper Manager.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fHopper Manager.");
 	}
 
 	@EventHandler

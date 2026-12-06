@@ -36,7 +36,7 @@ public class Redstone implements Listener {
 			Main.p.getServer().getPluginManager().registerEvents(new Redstone(), Main.p);
 		}
 
-		Bukkit.getLogger().info("    §e[§a✔§e] §fRedstone Culler.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fRedstone Culler.");
 	}
 
 	public static void CullRedstone() {

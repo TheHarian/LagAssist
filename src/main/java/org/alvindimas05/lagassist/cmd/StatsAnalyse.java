@@ -24,7 +24,7 @@ public class StatsAnalyse implements Listener {
 		if (!reload) {
 			Main.p.getServer().getPluginManager().registerEvents(new StatsAnalyse(), Main.p);
 		}
-		Bukkit.getLogger().info("    §e[§a✔§e] §fStatsAnalyse.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fStatsAnalyse.");
 	}
 
 	public static TextComponent genOverview() {

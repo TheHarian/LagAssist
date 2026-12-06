@@ -42,7 +42,7 @@ public enum ServerPackage {
             } catch (ClassNotFoundException ignored) {}
         }
 
-        Bukkit.getLogger().warning(Main.PREFIX + "Can't get server version from " + Bukkit.getMinecraftVersion());
+        Bukkit.getConsoleSender().sendMessage(Main.PREFIX + "Can't get server version from " + Bukkit.getMinecraftVersion());
 
         return "v" + mcVersion + "R1";
     }

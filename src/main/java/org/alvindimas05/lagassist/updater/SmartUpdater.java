@@ -37,18 +37,18 @@ public class SmartUpdater {
 				ui = getNextUpdate();
 
 				if (ui == null) {
-					Bukkit.getLogger().info("§2§lLag§f§lAssist §e» §fYou are up to date with LagAssist.");
+					Bukkit.getConsoleSender().sendMessage("§2§lLag§f§lAssist §e» §fYou are up to date with LagAssist.");
 					return;
 				}
 
-				Bukkit.getLogger().info("§2§lLag§f§lAssist §e» §fWe found a newer LagAssist version:");
+				Bukkit.getConsoleSender().sendMessage("§2§lLag§f§lAssist §e» §fWe found a newer LagAssist version:");
 				if (ui.isUnsafe()) {
-					Bukkit.getLogger().warning("§2§lLag§f§lAssist §e» §fThis version is considered Unsafe!");
+					Bukkit.getConsoleSender().sendMessage("§2§lLag§f§lAssist §e» §fThis version is considered Unsafe!");
 				}
-				Bukkit.getLogger().info("    §2[§e֍§2] §fVersion: " + ui.getVersion());
-				Bukkit.getLogger().info("    §2[§e֍§2] §fReviews: " + ((int) (ui.getRating() * 100)) / 100f + "§e★");
-				Bukkit.getLogger().info("    §2[§e֍§2] §fDownloads: " + ui.getDownloads());
-				Bukkit.getLogger().info("    §2[§e֍§2] §fFor more info, use §2/lagassist changelog");
+				Bukkit.getConsoleSender().sendMessage("    §2[§e֍§2] §fVersion: " + ui.getVersion());
+				Bukkit.getConsoleSender().sendMessage("    §2[§e֍§2] §fReviews: " + ((int) (ui.getRating() * 100)) / 100f + "§e★");
+				Bukkit.getConsoleSender().sendMessage("    §2[§e֍§2] §fDownloads: " + ui.getDownloads());
+				Bukkit.getConsoleSender().sendMessage("    §2[§e֍§2] §fFor more info, use §2/lagassist changelog");
 
 			}
 		});
@@ -136,7 +136,7 @@ public class SmartUpdater {
 
 		} catch (Exception e) {
 			e.printStackTrace();
-			Bukkit.getLogger().warning("§e[§a✖§e] §fCouldn't recognize Update data.");
+			Bukkit.getConsoleSender().sendMessage("§e[§a✖§e] §fCouldn't recognize Update data.");
 		}
 		return null;
 	}
@@ -147,7 +147,7 @@ public class SmartUpdater {
 			is = u.openStream();
 			return (JSONArray) JSONValue.parse(new InputStreamReader(is));
 		} catch (IOException e) {
-			Bukkit.getLogger().warning("§e[§a✖§e] §fCouldn't connect to Update Data.");
+			Bukkit.getConsoleSender().sendMessage("§e[§a✖§e] §fCouldn't connect to Update Data.");
 		}
 		return null;
 	}

@@ -26,7 +26,7 @@ public class PurgerMain {
 			}
 		}
 
-		Bukkit.getLogger().info("    §e[§a✔§e] §fLogCleaner System.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fLogCleaner System.");
 
 	}
 

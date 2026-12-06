@@ -32,7 +32,7 @@ public class ChkLimiter implements Listener {
 			Main.p.getServer().getPluginManager().registerEvents(new ChkLimiter(), Main.p);
 			runTask();
 		}
-		Bukkit.getLogger().info("    §e[§a✔§e] §fChunk Limiter.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fChunk Limiter.");
 
 		moblimit = Main.config.getInt("limiter.mobs.total-limit");
 		tilelimit = Main.config.getInt("limiter.tiles.total-limit");

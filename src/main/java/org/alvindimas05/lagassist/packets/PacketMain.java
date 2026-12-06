@@ -21,7 +21,7 @@ public class PacketMain implements Listener {
 		if (!reload) {
 			Main.p.getServer().getPluginManager().registerEvents(new PacketMain(), Main.p);
 		}
-		Bukkit.getLogger().info("    §e[§a✔§e] §fInjecting PacketListener.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fInjecting PacketListener.");
 	}
 
 	public static boolean isPacketEnabled() {

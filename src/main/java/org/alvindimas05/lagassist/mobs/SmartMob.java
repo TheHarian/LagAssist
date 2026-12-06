@@ -44,7 +44,7 @@ public class SmartMob implements Listener {
 			Main.p.getServer().getPluginManager().registerEvents(new SmartMob(), Main.p);
 		}
 		
-		Bukkit.getLogger().info("    §e[§a✔§e] §fSmart Mob Tools.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fSmart Mob Tools.");
 		mobs = Main.config.getStringList("smart-cleaner.mobs");
 
 		Whitelist = Main.config.getBoolean("smart-cleaner.whitelist");

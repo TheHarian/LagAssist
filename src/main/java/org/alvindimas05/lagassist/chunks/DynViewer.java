@@ -29,7 +29,7 @@ public class DynViewer implements Listener {
 		}
 
 		if (!Main.paper) {
-			Bukkit.getLogger().info("    §e[§a✖§e] §fChunkManager - No PaperSpigot found");
+			Bukkit.getConsoleSender().sendMessage("    §e[§a✖§e] §fChunkManager - No PaperSpigot found");
 			return;
 		}
 
@@ -42,7 +42,7 @@ public class DynViewer implements Listener {
 			runTask();
 		}
 
-		Bukkit.getLogger().info("    §e[§a✔§e] §fChunkManager.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fChunkManager.");
 
 	}
 

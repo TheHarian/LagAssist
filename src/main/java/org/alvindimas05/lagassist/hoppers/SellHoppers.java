@@ -38,7 +38,7 @@ public class SellHoppers {
 			prices.put(Material.getMaterial(stg), Main.config.getDouble(loc + "." + stg));
 		}
 		
-		Bukkit.getLogger().info("    §e[§a✔§e] §fSellHopper System");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fSellHopper System");
 	}
 	
 	public static double getMultiplierPercentage(OfflinePlayer pl) {

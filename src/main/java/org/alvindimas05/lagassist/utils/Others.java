@@ -40,14 +40,14 @@ public class Others {
 
 			if (fc.contains("version")) {
 				if (fc.getInt("version") != version) {
-					Bukkit.getLogger().info("�c�lLag�f�lAssist �e� �fUpdating " + f.getName() + " file!");
+					Bukkit.getConsoleSender().sendMessage("�c�lLag�f�lAssist �e� �fUpdating " + f.getName() + " file!");
 					f.renameTo(getOldFile(f));
 					Main.p.saveResource(f.getName(), false);
 					fc.load(f);
 
 				}
 			} else {
-				Bukkit.getLogger().info("�c�lLag�f�lAssist �e� �fUpdating " + f.getName() + " file!");
+				Bukkit.getConsoleSender().sendMessage("�c�lLag�f�lAssist �e� �fUpdating " + f.getName() + " file!");
 				f.renameTo(getOldFile(f));
 				Main.p.saveResource(f.getName(), false);
 				fc.load(f);

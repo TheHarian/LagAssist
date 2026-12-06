@@ -15,25 +15,25 @@ repositories {
 
 
 group = "org.alvindimas05.lagassist"
-version = "2.32.6"
+version = "2.32.5"
 description = "LagAssist"
 
 java {
     toolchain {
 //         Minecraft 1.8.8 - 1.16.5
-//         languageVersion.set(JavaLanguageVersion.of(8))
+         languageVersion.set(JavaLanguageVersion.of(8))
 //         Minecraft 1.17 - 1.20.2
 //         languageVersion.set(JavaLanguageVersion.of(17))
 //         Minecraft 1.20.3+
-         languageVersion.set(JavaLanguageVersion.of(21))
+//         languageVersion.set(JavaLanguageVersion.of(21))
     }
 }
 
 
 dependencies {
 //    Older paper-api only supports up to 1.16.5
-//    compileOnly("com.destroystokyo.paper:paper-api:1.16.5-R0.1-SNAPSHOT")
-    compileOnly("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
+    compileOnly("com.destroystokyo.paper:paper-api:1.16.5-R0.1-SNAPSHOT")
+//    compileOnly("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
     compileOnly("net.milkbowl.vault:VaultAPI:1.7")
 
     implementation("com.google.code.gson:gson:2.11.0")

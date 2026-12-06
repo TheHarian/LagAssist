@@ -77,7 +77,7 @@ public class SpecsGetter {
         };
 
         for (String p : patterns) {
-            var matcher = Pattern.compile(p).matcher(cpu);
+            Matcher matcher = Pattern.compile(p).matcher(cpu);
             if (matcher.find()) return matcher.group(1);
         }
 

@@ -54,7 +54,7 @@ public class SpawnerMgr implements Listener {
 		int ntsqrt = Main.config.getInt("spawner-check.custom-settings.player-range");
 		playerrange = ntsqrt * ntsqrt;
 
-		Bukkit.getLogger().info("    §e[§a✔§e] §fSpawner Manager.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fSpawner Manager.");
 	}
 
 	@EventHandler(priority = EventPriority.LOWEST)

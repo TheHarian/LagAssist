@@ -31,7 +31,7 @@ public class Physics implements Listener {
 		if (!reload) {
 			Main.p.getServer().getPluginManager().registerEvents(new Physics(), Main.p);
 		}
-		Bukkit.getLogger().info("    §e[§a✔§e] §fPhysics-Tweaker.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fPhysics-Tweaker.");
 		denyphysics = Main.config.getBoolean("deny-physics.enabled");
 		
 	}

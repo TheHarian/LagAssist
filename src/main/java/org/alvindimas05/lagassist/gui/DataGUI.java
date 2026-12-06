@@ -65,7 +65,7 @@ public class DataGUI {
 
 		AdminGUI.Enabler();
 
-		Bukkit.getLogger().info("    §e[§a✔§e] §fGUI.");
+		Bukkit.getConsoleSender().sendMessage("    §e[§a✔§e] §fGUI.");
 	}
 
 	private static void setItems() {
